@@ -9,3 +9,5 @@ Abre `index.html` en tu navegador o visita la.site de GitHub Pages de este repos
 ## Deployment
 
 Este sitio se despliega con GitHub Pages desde la rama `main` (carpeta `/root`).
+
+Sitio desplegado con GitHub Pages.
